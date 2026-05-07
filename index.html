@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>NexaUtility ∞ | 20,000+ Frontend Tools for Developers & Creators</title>
+    <meta name="description" content="The ultimate free toolbox for frontend developers: JSON formatter, Base64, JWT, YouTube thumbnail grabber, PDF merger, tweet generator, WhatsApp chat, code to image, text to handwriting, OCR and 20,000+ more tools.">
+    <meta name="keywords" content="frontend tools, developer utilities, JSON formatter, JWT debugger, base64, qr generator, youtube seo, content writing, pdf merger, image to text, code to image, nexa">
+    <meta name="author" content="NexaUtility">
+    <meta property="og:title" content="NexaUtility – 20k+ Frontend Tools">
+    <meta property="og:description" content="All the tools you need: JSON, JWT, thumbnails, PDF merge, hashtags, timers, and hundreds of expert guides.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://nexautility.io/">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.128.0/build/three.module.js"
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Force lowercase domain for consistent branding (optional, but ensures case-insensitive landing)
+        (function() {
+            var host = window.location.hostname;
+            var lowerHost = host.toLowerCase();
+            if (host !== lowerHost && lowerHost === 'nexautility.io') {
+                window.location.href = window.location.protocol + '//' + lowerHost + window.location.pathname + window.location.search;
+            }
+        })();
+    </script>
+</head>
+<body>
+    <div id="canvas-container"></div>
+    <div id="toast-message" class="toast"></div>
+    <div class="content">
+        <nav class="navbar glass-panel">
+            <div class="logo"><i class="fas fa-infinity"></i> NexaUtility</div>
+            <div class="controls">
+                <select id="language-selector" class="lang-select neo-input" aria-label="Language selector">
+                    <option value="en">🌐 English</option>
+                    <option value="es">🇪🇸 Español</option>
+                    <option value="fr">🇫🇷 Français</option>
+                    <option value="zh">🇨🇳 中文</option>
+                    <option value="hi">🇮🇳 हिंदी</option>
+                    <option value="ur">🇵🇰 اردو</option>
+                </select>
+                <select id="theme-selector" class="theme-select neo-input" aria-label="Theme selector">
+                    <option value="dark">🌙 Dark</option>
+                    <option value="light">☀️ Light</option>
+                    <option value="neon">💚 Neon</option>
+                    <option value="midnight">🌌 Midnight</option>
+                    <option value="ocean">🌊 Ocean</option>
+                </select>
+            </div>
+        </nav>
+
+        <div class="hero">
+            <h1 id="hero-title">NexaUtility <span class="glow-text">∞</span></h1>
+            <p id="hero-desc">The complete frontend developer's arsenal – 20,000+ intelligent tools, real‑time utilities, and expert guides.</p>
+            <div class="stats-badge" id="tool-stats-badge">
+                <i class="fas fa-cogs"></i> <span id="tool-count">20,000+</span> Active Neural Tools
+            </div>
+        </div>
+
+        <div class="tools-section">
+            <div class="toolbar glass-panel">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="search-input" placeholder="Search 20k+ tools (JSON, JWT, thumbnail, OCR...)" autocomplete="off">
+                </div>
+                <select id="category-filter" class="category-filter neo-input" aria-label="Tool category">
+                    <option value="all">🌀 All Categories</option>
+                    <option value="Developer">⚡ Developer</option>
+                    <option value="Frontend">🎨 Frontend</option>
+                    <option value="YouTuber">📺 YouTuber</option>
+                    <option value="Content Writer">✍️ Content Writer</option>
+                    <option value="Designer">🎨 Designer</option>
+                    <option value="SEO & Marketing">📈 SEO & Marketing</option>
+                    <option value="AI Tools">🧠 AI Tools</option>
+                    <option value="Productivity">⏱️ Productivity</option>
+                    <option value="Social Media">📱 Social Media</option>
+                    <option value="Data/JSON">🗃️ Data/JSON</option>
+                    <option value="Crypto">🔐 Crypto</option>
+                    <option value="PDF Tools">📄 PDF Tools</option>
+                    <option value="Image Tools">🖼️ Image Tools</option>
+                    <option value="Text Tools">✍️ Text Tools</option>
+                </select>
+            </div>
+            <div id="tools-grid-container" class="tools-grid"></div>
+            <div id="pagination-container" class="pagination"></div>
+        </div>
+
+        <!-- Knowledge Hub: 1000+ long‑form articles for SEO -->
+        <div class="knowledge-hub">
+            <div class="section-header"><h2><i class="fas fa-newspaper"></i> Frontend Intelligence Hub</h2><p>1000+ expert articles to master modern web development</p></div>
+            <div id="articles-container" class="articles-grid"></div>
+        </div>
+
+        <footer>
+            <p>⚡ NexaUtility — the ultimate frontend toolkit for the next century</p>
+            <div class="review-email"><i class="fas fa-envelope"></i> Share your feedback: <a href="mailto:casualtesting15@gmail.com">casualtesting15@gmail.com</a></div>
+            <p style="margin-top:12px;font-size:0.7rem;">© 2026 NexaUtility | 20k+ Tools | 1k+ Guides | Built for frontend developers</p>
+        </footer>
+    </div>
+
+    <div id="tool-modal" class="modal">
+        <div class="modal-content glass-panel">
+            <span class="modal-close">&times;</span>
+            <h3 id="modal-title">Tool Name</h3>
+            <div id="modal-body" class="tool-action-area">Loading interactive module...</div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
